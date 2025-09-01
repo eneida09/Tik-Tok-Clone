@@ -1,0 +1,53 @@
+.videoFooter {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  color: white;
+  padding: 20px;
+  width: 90%;
+}
+
+.videoFooter__text {
+  line-height: 5px;
+}
+
+.videoFooter__tickerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.videoFooter__ticker {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.videoFooter__icon {
+  font-size: 20px;
+  margin-right: 5px;
+}
+
+.videoFooter__song {
+  flex: 1;
+}
+
+.videoFooter__record {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  animation: spin 4s linear infinite;
+  filter: invert(100%);
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

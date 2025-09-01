@@ -1,0 +1,10 @@
+.videoSidebar {
+  position: absolute;
+  bottom: 10%;
+  right: 30px;
+  color: white;
+}
+
+.videoSidebar__button {
+  text-align: center;
+}
